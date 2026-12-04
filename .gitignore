@@ -22,3 +22,27 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Carpetas de compilacion
+bin/
+out/
+target/
+build/
+
+# Configuracion local de VS Code
+.vscode/
+
+# Configuracion de IntelliJ IDEA
+.idea/
+*.iml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+
+# Partidas guardadas localmente
+data/saves/*
+!data/saves/.gitkeep
